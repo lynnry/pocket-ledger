@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F8F8F4;
+  --foreground: #263B30;
+  --card: #FFFFFF;
+  --card-foreground: #263B30;
+  --primary: #8FAE96;
+  --primary-hover: #7B9B83;
+  --primary-foreground: #FFFFFF;
+  --secondary: #DCE8DC;
+  --secondary-foreground: #263B30;
+  --muted: #F0F2EC;
+  --muted-foreground: #66776D;
+  --border: #E3E7DF;
+  --input: #E3E7DF;
+  --ring: #8FAE96;
+  --destructive: #B85C5C;
+  --destructive-foreground: #FFFFFF;
+  --warning: #C98A4B;
+  --success: #4E7A5B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
